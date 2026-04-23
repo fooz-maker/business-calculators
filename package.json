@@ -1,0 +1,33 @@
+{
+  "name": "business-calculators",
+  "version": "1.0.0",
+  "description": "Pure TypeScript business calculator functions — ROI, profit margin, freelance rate, and late fee calculators with industry benchmarks.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --import tsx src/test.ts"
+  },
+  "keywords": [
+    "calculator",
+    "roi-calculator",
+    "profit-margin",
+    "freelance-rate",
+    "late-fee",
+    "business",
+    "finance",
+    "typescript"
+  ],
+  "author": "fooz-maker",
+  "license": "MIT",
+  "homepage": "https://prodyard.com/tools",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fooz-maker/business-calculators"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0"
+  }
+}
